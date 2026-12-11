@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#1769aa">
+  <title>Wallet Demo</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand"><span class="mark">W</span><span>Wallet Demo</span></div>
+    <span class="demo">DEMO</span>
+  </header>
+  <main>
+    <section class="balance">
+      <p>Демонстрационный счёт</p>
+      <h1>125 000 ₸</h1>
+      <small>Вымышленные данные · не банковский счёт</small>
+    </section>
+    <section class="actions">
+      <button type="button" data-message="Это демонстрация. Переводы недоступны.">↗<span>Перевести</span></button>
+      <button type="button" data-message="Это демонстрация. Оплата недоступна.">▣<span>Оплатить</span></button>
+      <button type="button" data-message="Это демонстрация. Пополнение недоступно.">＋<span>Пополнить</span></button>
+    </section>
+    <section class="panel">
+      <h2>Последние операции</h2>
+      <div class="transaction"><span class="circle">☕</span><div><b>Кофейня</b><small>Сегодня, 10:42</small></div><strong>− 1 500 ₸</strong></div>
+      <div class="transaction"><span class="circle">🛍</span><div><b>Покупка</b><small>Вчера, 18:16</small></div><strong>− 8 900 ₸</strong></div>
+      <div class="transaction"><span class="circle">＋</span><div><b>Тестовое зачисление</b><small>Вчера, 09:05</small></div><strong class="positive">+ 20 000 ₸</strong></div>
+    </section>
+    <aside class="notice"><b>Только демонстрация</b><br>Это учебный макет. Он не связан с Kaspi или каким-либо банком, не подтверждает личность и не выполняет платежи.</aside>
+  </main>
+  <nav class="bottom"><span class="selected">⌂<small>Главная</small></span><span>▤<small>История</small></span><span>♙<small>Профиль</small></span></nav>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
